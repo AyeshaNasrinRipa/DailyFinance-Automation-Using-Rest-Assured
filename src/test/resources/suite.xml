@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="UserAndItemTestSuite" parallel="false">
+
+    <!-- Define the test -->
+    <test name="UserAndItemTests">
+        <classes>
+            <!-- UserTestRunner class -->
+            <class name="testrunner.UserTestRunner"/>
+        </classes>
+    </test>
+
+</suite>
